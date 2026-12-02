@@ -1,0 +1,29 @@
+# Binários e ficheiros de compilação DAVE 4 / Eclipse CDT (ARM GCC)
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.o
+*.d
+*.lst
+*.map
+*.srec
+solver.bak
+solver.log
+
+# Simulação PLECS temporários
+*.plecs~
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDEs e Sistema Operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
